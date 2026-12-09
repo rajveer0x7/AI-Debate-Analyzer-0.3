@@ -18,6 +18,6 @@ services:
       - key: DATABASE_NAME
         value: debate_analyzer
       - key: FRONTEND_URL
-        sync: false
+        value: https://ai-debate-analyzer-0-3.vercel.app
       - key: AI_API_KEY
         sync: false

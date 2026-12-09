@@ -1,11 +1,13 @@
-Flask==3.0.3
-Flask-Cors==4.0.1
-pymongo==4.7.2
-python-dotenv==1.0.1
-nltk==3.8.1
-scikit-learn==1.4.2
-numpy==1.26.4
-gunicorn==22.0.0
-dnspython==2.6.1
-requests==2.32.3
-SpeechRecognition==3.14.5
+Flask>=3.0.3
+Flask-Cors>=4.0.1
+pymongo>=4.7.2
+python-dotenv>=1.0.1
+nltk>=3.8.1
+scikit-learn>=1.4.2
+numpy>=1.26.4
+gunicorn>=22.0.0
+dnspython>=2.6.1
+requests>=2.32.3
+SpeechRecognition>=3.14.5
+audioop-lts>=0.2.2; python_version >= "3.13"
+standard-aifc>=3.13.0; python_version >= "3.13"

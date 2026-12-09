@@ -132,7 +132,7 @@ export default function Home({ setActivePage, setPreloadDebate }) {
           {/* Right Vertical Tool / Social Icons */}
           <div className="absolute right-6 top-1/2 -translate-y-1/2 hidden sm:flex flex-col items-center space-y-5 z-30 text-purple-200/70">
             <a 
-              href="https://github.com" 
+              href="https://github.com/rajveer0x7/AI-Debate-Analyzer-0.3" 
               target="_blank" 
               rel="noreferrer"
               className="hover:text-white hover:scale-110 transition-all p-1.5 rounded-md hover:bg-white/10"
