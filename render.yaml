@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: ai-debate-analyzer-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt && python backend/build_nltk.py
+    startCommand: gunicorn --chdir backend app:app --bind 0.0.0.0:$PORT --workers 2 --threads 4 --timeout 120
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: FLASK_ENV
+        value: production
+      - key: DEBUG
+        value: "False"
+      - key: MONGO_URI
+        sync: false
+      - key: DATABASE_NAME
+        value: debate_analyzer
+      - key: FRONTEND_URL
+        sync: false
+      - key: AI_API_KEY
+        sync: false

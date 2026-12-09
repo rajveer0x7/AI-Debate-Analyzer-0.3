@@ -1,0 +1,1741 @@
+{
+  "analyses": [
+    {
+      "_id": "741e8c00-a7fe-4d27-b3ab-c32a5d9aba58",
+      "argument": "Historical technological disruptions consistently generated more employment opportunities than they eliminated. AI will augment human productivity, eliminate repetitive drudgery, and catalyze entirely novel industries that demand human judgment and creativity.",
+      "argument_strength": {
+        "causal_markers": [],
+        "depth_score": 65,
+        "evidence_markers": [],
+        "evidence_score": 0,
+        "logic_score": 0,
+        "rating": "Weak / Unsubstantiated",
+        "score": 43,
+        "strengths": [
+          "Features structured multi-sentence progression from premise to conclusion."
+        ],
+        "weaknesses": [
+          "Lacks specific empirical evidence, academic studies, or statistical data to back the assertion.",
+          "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation.",
+          "Loose topical connection; drifts away from the primary debate resolution."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 15.0,
+        "explanation": "Clear and articulate expression. Sentences are generally coherent with reasonable structural flow.",
+        "found_transitions": [],
+        "grade_level": "Grade 22+ (Advanced Academic)",
+        "lexical_diversity": 0.91,
+        "rating": "Good Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 70,
+        "sentence_count": 2,
+        "transition_count": 0,
+        "word_count": 30
+      },
+      "counterargument": {
+        "core_objections": [
+          "Prohibiting technological innovation leaves students unprepared for modern AI-driven professional landscapes.",
+          "Well-regulated AI tools reduce administrative burdens on educators, liberating time for 1-on-1 human connection.",
+          "Adaptive algorithms provide customized pacing for neurodiverse learners who fall behind in standardized curricula."
+        ],
+        "opposing_position": "PRO",
+        "rebuttal_strategy": "To defend your CON stance, address whether the benefits of human can be achieved while mitigating these pro risks.",
+        "summary": "From the PRO standpoint on \"Will artificial intelligence cause mass net unemployment?\" (regarding human, augment human), challengers argue that prohibiting technological innovation leaves students unprepared for modern ai-driven professional landscapes Furthermore, well-regulated ai tools reduce administrative burdens on educators, liberating time for 1-on-1 human connection."
+      },
+      "created_at": "2026-12-04T09:49:16.858823Z",
+      "keywords": [
+        {
+          "category": "Core Entity",
+          "is_bigram": false,
+          "score": 42,
+          "word": "Human"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "augment human"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "catalyze entirely"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "consistently generated"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "generated employment"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "historical technological"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "human judgment"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "human productivity"
+        }
+      ],
+      "overall_score": 38,
+      "position": "CON",
+      "relevance": {
+        "cosine_similarity": 0.0,
+        "explanation": "The argument does not sufficiently engage with the specified topic. Consider explicitly referencing topic concepts such as: intelligence, mass, cause, net.",
+        "keyword_overlap_ratio": 0.0,
+        "rating": "Low Relevance",
+        "score": 25,
+        "shared_terms": [],
+        "unaddressed_topic_terms": [
+          "Intelligence",
+          "Mass",
+          "Cause",
+          "Net",
+          "Unemployment",
+          "Artificial"
+        ]
+      },
+      "sentiment": {
+        "compound": 0.489,
+        "explanation": "Argument carries an optimistic/favorable sentiment (polarity: +0.49). The rhetorical tone is impassioned, emphasizing constructive aspects.",
+        "label": "Moderately Positive",
+        "negative": 0.155,
+        "neutral": 0.632,
+        "polarity_percentage": 74,
+        "positive": 0.213,
+        "subjectivity": 0.55,
+        "tone": "Impassioned"
+      },
+      "strengths": [
+        "Features structured multi-sentence progression from premise to conclusion."
+      ],
+      "suggestions": [
+        "Integrate empirical evidence: Cite specific academic research, statistical percentages, or real-world case studies to transform intuitive claims into authoritative proof.",
+        "Strengthen causal mechanisms: Use connective phrasing such as 'Consequently, this results in...', 'Empirical precedent shows...', or 'Due to this asymmetry...' to explicitly trace premises to conclusions.",
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Directly tackle core debate dimensions: Explicitly incorporate key resolution elements (Intelligence, Mass) to tighten topical relevance.",
+        "Pre-empt the PRO objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Will artificial intelligence cause mass net unemployment?",
+      "topics": {
+        "all_detected_domains": [
+          "Technology & AI",
+          "Economy & Employment"
+        ],
+        "confidence": 65,
+        "primary_domain": "Technology & AI",
+        "secondary_domain": "Economy & Employment",
+        "subtopics": [
+          "Human",
+          "Augment Human",
+          "Catalyze Entirely",
+          "Consistently Generated"
+        ]
+      },
+      "weaknesses": [
+        "Lacks specific empirical evidence, academic studies, or statistical data to back the assertion.",
+        "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation.",
+        "Loose topical connection; drifts away from the primary debate resolution."
+      ]
+    },
+    {
+      "_id": "b67fa2cd-0cd9-4495-a760-f6c8a24ace4c",
+      "argument": "Generative AI and automated cognitive software replace white-collar and creative workflows at an unprecedented velocity. Because automation decouples economic output from human labor faster than new industries emerge, structural unemployment will inevitably escalate.",
+      "argument_strength": {
+        "causal_markers": [
+          "because"
+        ],
+        "depth_score": 65,
+        "evidence_markers": [],
+        "evidence_score": 0,
+        "logic_score": 30,
+        "rating": "Weak / Unsubstantiated",
+        "score": 43,
+        "strengths": [
+          "Employs causal and logical connectors (because) to substantiate claims.",
+          "Features structured multi-sentence progression from premise to conclusion."
+        ],
+        "weaknesses": [
+          "Lacks specific empirical evidence, academic studies, or statistical data to back the assertion.",
+          "Loose topical connection; drifts away from the primary debate resolution."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 16.5,
+        "explanation": "Clear and articulate expression. Sentences are generally coherent with reasonable structural flow.",
+        "found_transitions": [],
+        "grade_level": "Grade 20+ (Advanced Academic)",
+        "lexical_diversity": 1.0,
+        "rating": "Good Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 70,
+        "sentence_count": 2,
+        "transition_count": 0,
+        "word_count": 33
+      },
+      "counterargument": {
+        "core_objections": [
+          "Over-reliance on automation risks eroding foundational critical thinking and interpersonal mentorship.",
+          "Algorithmic decision-making often inherits systemic biases and lacks transparency or ethical accountability.",
+          "Significant data privacy concerns arise when proprietary learning metrics and behavioral tracking are centralized."
+        ],
+        "opposing_position": "CON",
+        "rebuttal_strategy": "To defend your PRO stance, address whether the benefits of automated cognitive can be achieved while mitigating these con risks.",
+        "summary": "From the CON standpoint on \"Will artificial intelligence cause mass net unemployment?\" (regarding automated cognitive, automation decouples), challengers argue that over-reliance on automation risks eroding foundational critical thinking and interpersonal mentorship Furthermore, algorithmic decision-making often inherits systemic biases and lacks transparency or ethical accountability."
+      },
+      "created_at": "2026-12-04T09:49:16.821463Z",
+      "keywords": [
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "automated cognitive"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "automation decouples"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "human labor"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "industries emerge"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "inevitably escalate"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "labor faster"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "new industries"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "output human"
+        }
+      ],
+      "overall_score": 39,
+      "position": "PRO",
+      "relevance": {
+        "cosine_similarity": 0.022,
+        "explanation": "The argument does not sufficiently engage with the specified topic. Consider explicitly referencing topic concepts such as: intelligence, mass, cause, net.",
+        "keyword_overlap_ratio": 0.17,
+        "rating": "Low Relevance",
+        "score": 25,
+        "shared_terms": [
+          "Unemployment"
+        ],
+        "unaddressed_topic_terms": [
+          "Intelligence",
+          "Mass",
+          "Cause",
+          "Net",
+          "Artificial"
+        ]
+      },
+      "sentiment": {
+        "compound": 0.0,
+        "explanation": "Argument maintains a measured, neutral stance (polarity: +0.00). The rhetorical tone is analytical & objective with low emotional bias.",
+        "label": "Neutral / Balanced",
+        "negative": 0.079,
+        "neutral": 0.842,
+        "polarity_percentage": 50,
+        "positive": 0.079,
+        "subjectivity": 0.24,
+        "tone": "Analytical & Objective"
+      },
+      "strengths": [
+        "Employs causal and logical connectors (because) to substantiate claims.",
+        "Features structured multi-sentence progression from premise to conclusion."
+      ],
+      "suggestions": [
+        "Integrate empirical evidence: Cite specific academic research, statistical percentages, or real-world case studies to transform intuitive claims into authoritative proof.",
+        "Strengthen causal mechanisms: Use connective phrasing such as 'Consequently, this results in...', 'Empirical precedent shows...', or 'Due to this asymmetry...' to explicitly trace premises to conclusions.",
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Directly tackle core debate dimensions: Explicitly incorporate key resolution elements (Intelligence, Mass) to tighten topical relevance.",
+        "Pre-empt the CON objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Will artificial intelligence cause mass net unemployment?",
+      "topics": {
+        "all_detected_domains": [
+          "Technology & AI",
+          "Economy & Employment"
+        ],
+        "confidence": 81,
+        "primary_domain": "Technology & AI",
+        "secondary_domain": "Economy & Employment",
+        "subtopics": [
+          "Automated Cognitive",
+          "Automation Decouples",
+          "Human Labor",
+          "Industries Emerge"
+        ]
+      },
+      "weaknesses": [
+        "Lacks specific empirical evidence, academic studies, or statistical data to back the assertion.",
+        "Loose topical connection; drifts away from the primary debate resolution."
+      ]
+    },
+    {
+      "_id": "6293d7eb-3a8e-4a0c-b71b-c8572869f87b",
+      "argument": "Mandating government regulation over recommendation algorithms creates dangerous precedents for state censorship, chills legitimate political discourse, and penalizes platform innovation under the subjective pretext of content safety.",
+      "argument_strength": {
+        "causal_markers": [
+          "creates"
+        ],
+        "depth_score": 65,
+        "evidence_markers": [],
+        "evidence_score": 0,
+        "logic_score": 30,
+        "rating": "Developing Argument",
+        "score": 52,
+        "strengths": [
+          "Employs causal and logical connectors (creates) to substantiate claims.",
+          "Firmly reinforces the declared CON stance with targeted evaluative vocabulary."
+        ],
+        "weaknesses": [
+          "Lacks specific empirical evidence, academic studies, or statistical data to back the assertion.",
+          "Brief statement with limited argumentative elaboration; vulnerable to under-specification."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 27.0,
+        "explanation": "Comprehensible, but sentence length variance or dense vocabulary occasionally impedes rapid comprehension.",
+        "found_transitions": [],
+        "grade_level": "Grade 25+ (Advanced Academic)",
+        "lexical_diversity": 1.0,
+        "rating": "Moderate Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 66,
+        "sentence_count": 1,
+        "transition_count": 0,
+        "word_count": 27
+      },
+      "counterargument": {
+        "core_objections": [
+          "While the highlighted risks and challenges are valid, proponents maintain that proactive governance and adaptive safeguards can mitigate downside outcomes.",
+          "An opposing perspective emphasizes that inaction incurs severe opportunity costs, allowing existing inefficiencies and inequities to persist unaddressed.",
+          "Supporters demonstrate that empirical precedents have successfully overcome these obstacles through iterative adjustments and collaborative standards."
+        ],
+        "opposing_position": "PRO",
+        "rebuttal_strategy": "To defend your CON stance, address whether the benefits of algorithms creates can be achieved while mitigating these pro risks.",
+        "summary": "From the PRO standpoint on \"Should social media algorithms be legally regulated?\" (regarding algorithms creates, censorship chills), challengers argue that while the highlighted risks and challenges are valid, proponents maintain that proactive governance and adaptive safeguards can mitigate downside outcomes Furthermore, an opposing perspective emphasizes that inaction incurs severe opportunity costs, allowing existing inefficiencies and inequities to persist unaddressed."
+      },
+      "created_at": "2026-12-04T09:49:16.782070Z",
+      "keywords": [
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "algorithms creates"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "censorship chills"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "chills legitimate"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "content safety"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "creates dangerous"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "dangerous precedents"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "discourse penalizes"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "legitimate political"
+        }
+      ],
+      "overall_score": 55,
+      "position": "CON",
+      "relevance": {
+        "cosine_similarity": 0.027,
+        "explanation": "The argument touches on key facets of the debate topic (regulated, algorithms), but could more directly incorporate: social, media, legally.",
+        "keyword_overlap_ratio": 0.4,
+        "rating": "Moderately Relevant",
+        "score": 62,
+        "shared_terms": [
+          "Regulated",
+          "Algorithms"
+        ],
+        "unaddressed_topic_terms": [
+          "Social",
+          "Media",
+          "Legally"
+        ]
+      },
+      "sentiment": {
+        "compound": 0.527,
+        "explanation": "Argument carries an optimistic/favorable sentiment (polarity: +0.53). The rhetorical tone is impassioned, emphasizing constructive aspects.",
+        "label": "Strongly Positive",
+        "negative": 0.092,
+        "neutral": 0.685,
+        "polarity_percentage": 76,
+        "positive": 0.223,
+        "subjectivity": 0.47,
+        "tone": "Impassioned"
+      },
+      "strengths": [
+        "Employs causal and logical connectors (creates) to substantiate claims.",
+        "Firmly reinforces the declared CON stance with targeted evaluative vocabulary."
+      ],
+      "suggestions": [
+        "Integrate empirical evidence: Cite specific academic research, statistical percentages, or real-world case studies to transform intuitive claims into authoritative proof.",
+        "Strengthen causal mechanisms: Use connective phrasing such as 'Consequently, this results in...', 'Empirical precedent shows...', or 'Due to this asymmetry...' to explicitly trace premises to conclusions.",
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Directly tackle core debate dimensions: Explicitly incorporate key resolution elements (Social, Media) to tighten topical relevance.",
+        "Pre-empt the PRO objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Should social media algorithms be legally regulated?",
+      "topics": {
+        "all_detected_domains": [
+          "Governance, Law & Policy",
+          "Technology & AI",
+          "Healthcare & Well-being"
+        ],
+        "confidence": 69,
+        "primary_domain": "Governance, Law & Policy",
+        "secondary_domain": "Technology & AI",
+        "subtopics": [
+          "Algorithms Creates",
+          "Censorship Chills",
+          "Chills Legitimate",
+          "Content Safety"
+        ]
+      },
+      "weaknesses": [
+        "Lacks specific empirical evidence, academic studies, or statistical data to back the assertion.",
+        "Brief statement with limited argumentative elaboration; vulnerable to under-specification."
+      ]
+    },
+    {
+      "_id": "11fb6e5a-552b-428d-8f57-864a17a87a4c",
+      "argument": "Unregulated algorithmic feeds maximize engagement by systematically amplifying sensationalism and extreme content, which documented clinical psychological studies link to adolescent depression and mental health decline. Therefore, independent regulatory oversight is essential for public welfare.",
+      "argument_strength": {
+        "causal_markers": [
+          "therefore"
+        ],
+        "depth_score": 65,
+        "evidence_markers": [
+          "documented",
+          "studies"
+        ],
+        "evidence_score": 50,
+        "logic_score": 30,
+        "rating": "Weak / Unsubstantiated",
+        "score": 47,
+        "strengths": [
+          "Employs causal and logical connectors (therefore) to substantiate claims.",
+          "Includes empirical or evidentiary framing (documented, studies).",
+          "Firmly reinforces the declared PRO stance with targeted evaluative vocabulary.",
+          "Features structured multi-sentence progression from premise to conclusion."
+        ],
+        "weaknesses": [
+          "Loose topical connection; drifts away from the primary debate resolution."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 17.0,
+        "explanation": "Clear and articulate expression. Sentences are generally coherent with reasonable structural flow.",
+        "found_transitions": [
+          "therefore"
+        ],
+        "grade_level": "Grade 22+ (Advanced Academic)",
+        "lexical_diversity": 1.0,
+        "rating": "Good Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 72,
+        "sentence_count": 2,
+        "transition_count": 1,
+        "word_count": 34
+      },
+      "counterargument": {
+        "core_objections": [
+          "While the presented advantages are noteworthy, opponents argue that unforeseen secondary effects and implementation costs outweigh the immediate benefits.",
+          "A critical counterpoint contends that this perspective understates systemic inequities, execution friction, and the loss of essential qualitative safeguards.",
+          "Critics emphasize that institutional dependence on this approach creates single points of failure and diminishes resilience in changing conditions."
+        ],
+        "opposing_position": "CON",
+        "rebuttal_strategy": "To defend your PRO stance, address whether the benefits of adolescent depression can be achieved while mitigating these con risks.",
+        "summary": "From the CON standpoint on \"Should social media algorithms be legally regulated?\" (regarding adolescent depression, algorithmic feeds), challengers argue that while the presented advantages are noteworthy, opponents argue that unforeseen secondary effects and implementation costs outweigh the immediate benefits Furthermore, a critical counterpoint contends that this perspective understates systemic inequities, execution friction, and the loss of essential qualitative safeguards."
+      },
+      "created_at": "2026-12-04T09:49:16.741847Z",
+      "keywords": [
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "adolescent depression"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "algorithmic feeds"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "amplifying sensationalism"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "clinical psychological"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "independent regulatory"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "link adolescent"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "maximize engagement"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "mental health"
+        }
+      ],
+      "overall_score": 44,
+      "position": "PRO",
+      "relevance": {
+        "cosine_similarity": 0.0,
+        "explanation": "The argument does not sufficiently engage with the specified topic. Consider explicitly referencing topic concepts such as: regulated, social, media, legally.",
+        "keyword_overlap_ratio": 0.2,
+        "rating": "Low Relevance",
+        "score": 25,
+        "shared_terms": [
+          "Algorithms"
+        ],
+        "unaddressed_topic_terms": [
+          "Regulated",
+          "Social",
+          "Media",
+          "Legally"
+        ]
+      },
+      "sentiment": {
+        "compound": -0.178,
+        "explanation": "Argument presents a critical/adversarial sentiment (polarity: -0.18). The rhetorical tone is assertive & direct, emphasizing risks or shortcomings.",
+        "label": "Moderately Negative",
+        "negative": 0.096,
+        "neutral": 0.827,
+        "polarity_percentage": 41,
+        "positive": 0.078,
+        "subjectivity": 0.26,
+        "tone": "Assertive & Direct"
+      },
+      "strengths": [
+        "Employs causal and logical connectors (therefore) to substantiate claims.",
+        "Includes empirical or evidentiary framing (documented, studies).",
+        "Firmly reinforces the declared PRO stance with targeted evaluative vocabulary.",
+        "Features structured multi-sentence progression from premise to conclusion."
+      ],
+      "suggestions": [
+        "Strengthen causal mechanisms: Use connective phrasing such as 'Consequently, this results in...', 'Empirical precedent shows...', or 'Due to this asymmetry...' to explicitly trace premises to conclusions.",
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Directly tackle core debate dimensions: Explicitly incorporate key resolution elements (Regulated, Social) to tighten topical relevance.",
+        "Pre-empt the CON objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Should social media algorithms be legally regulated?",
+      "topics": {
+        "all_detected_domains": [
+          "Healthcare & Well-being",
+          "Society & Human Rights",
+          "Technology & AI"
+        ],
+        "confidence": 81,
+        "primary_domain": "Healthcare & Well-being",
+        "secondary_domain": "Society & Human Rights",
+        "subtopics": [
+          "Adolescent Depression",
+          "Algorithmic Feeds",
+          "Amplifying Sensationalism",
+          "Clinical Psychological"
+        ]
+      },
+      "weaknesses": [
+        "Loose topical connection; drifts away from the primary debate resolution."
+      ]
+    },
+    {
+      "_id": "a599fe66-df56-480d-b0a7-81c64735ac7f",
+      "argument": "Implementing AI in schools risks commodifying education, diminishing genuine teacher-student mentorship, and exposing sensitive pupil behavioral data to private tech conglomerates without verified pedagogic benefits.",
+      "argument_strength": {
+        "causal_markers": [],
+        "depth_score": 65,
+        "evidence_markers": [
+          "data"
+        ],
+        "evidence_score": 25,
+        "logic_score": 0,
+        "rating": "Developing Argument",
+        "score": 58,
+        "strengths": [
+          "Includes empirical or evidentiary framing (data).",
+          "Firmly reinforces the declared CON stance with targeted evaluative vocabulary."
+        ],
+        "weaknesses": [
+          "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation.",
+          "Brief statement with limited argumentative elaboration; vulnerable to under-specification."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 25.0,
+        "explanation": "Clear and articulate expression. Sentences are generally coherent with reasonable structural flow.",
+        "found_transitions": [],
+        "grade_level": "Grade 24+ (Advanced Academic)",
+        "lexical_diversity": 1.0,
+        "rating": "Good Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 70,
+        "sentence_count": 1,
+        "transition_count": 0,
+        "word_count": 25
+      },
+      "counterargument": {
+        "core_objections": [
+          "Personalized diagnostic feedback addresses individual learning gaps far faster than traditional one-size-fits-all instruction.",
+          "Modern tools empower teachers with actionable student progress analytics to prevent dropouts.",
+          "Universal online learning resources enable equitable access to educational materials globally."
+        ],
+        "opposing_position": "PRO",
+        "rebuttal_strategy": "To defend your CON stance, address whether the benefits of behavioral data can be achieved while mitigating these pro risks.",
+        "summary": "From the PRO standpoint on \"Should AI be used in education?\" (regarding behavioral data, commodifying education), challengers argue that personalized diagnostic feedback addresses individual learning gaps far faster than traditional one-size-fits-all instruction Furthermore, modern tools empower teachers with actionable student progress analytics to prevent dropouts."
+      },
+      "created_at": "2026-12-04T09:49:16.668913Z",
+      "keywords": [
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "behavioral data"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "commodifying education"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "conglomerates verified"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "data private"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "diminishing genuine"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "education diminishing"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "mentorship exposing"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "pedagogic benefits"
+        }
+      ],
+      "overall_score": 66,
+      "position": "CON",
+      "relevance": {
+        "cosine_similarity": 0.078,
+        "explanation": "The argument directly addresses the primary core debate concepts. Key aligned terms: education, ai.",
+        "keyword_overlap_ratio": 1.0,
+        "rating": "Highly Relevant",
+        "score": 88,
+        "shared_terms": [
+          "Education",
+          "Ai"
+        ],
+        "unaddressed_topic_terms": []
+      },
+      "sentiment": {
+        "compound": -0.658,
+        "explanation": "Argument presents a critical/adversarial sentiment (polarity: -0.66). The rhetorical tone is impassioned, emphasizing risks or shortcomings.",
+        "label": "Strongly Negative",
+        "negative": 0.225,
+        "neutral": 0.775,
+        "polarity_percentage": 17,
+        "positive": 0.0,
+        "subjectivity": 0.34,
+        "tone": "Impassioned"
+      },
+      "strengths": [
+        "Includes empirical or evidentiary framing (data).",
+        "Firmly reinforces the declared CON stance with targeted evaluative vocabulary."
+      ],
+      "suggestions": [
+        "Integrate empirical evidence: Cite specific academic research, statistical percentages, or real-world case studies to transform intuitive claims into authoritative proof.",
+        "Strengthen causal mechanisms: Use connective phrasing such as 'Consequently, this results in...', 'Empirical precedent shows...', or 'Due to this asymmetry...' to explicitly trace premises to conclusions.",
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Modulate rhetoric for objectivity: Temper strongly emotional wording with analytical qualifiers ('tends to', 'substantially', 'in observed instances') to disarm skeptical debaters.",
+        "Pre-empt the PRO objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Should AI be used in education?",
+      "topics": {
+        "all_detected_domains": [
+          "Education & Learning",
+          "Technology & AI"
+        ],
+        "confidence": 77,
+        "primary_domain": "Education & Learning",
+        "secondary_domain": "Technology & AI",
+        "subtopics": [
+          "Behavioral Data",
+          "Commodifying Education",
+          "Conglomerates Verified",
+          "Data Private"
+        ]
+      },
+      "weaknesses": [
+        "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation.",
+        "Brief statement with limited argumentative elaboration; vulnerable to under-specification."
+      ]
+    },
+    {
+      "_id": "6c14c84f-3376-4765-b035-2d4ed949242b",
+      "argument": "AI tutors can provide customized pacing and individualized explanations for students, allowing struggling learners to master concepts without peer pressure. Research from multiple educational studies demonstrates that immediate diagnostic feedback accelerates curriculum mastery by over 25 percent.",
+      "argument_strength": {
+        "causal_markers": [],
+        "depth_score": 65,
+        "evidence_markers": [
+          "percent",
+          "research",
+          "studies"
+        ],
+        "evidence_score": 100,
+        "logic_score": 0,
+        "rating": "Developing Argument",
+        "score": 66,
+        "strengths": [
+          "Includes empirical or evidentiary framing (percent, research).",
+          "Features structured multi-sentence progression from premise to conclusion."
+        ],
+        "weaknesses": [
+          "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 18.0,
+        "explanation": "Clear and articulate expression. Sentences are generally coherent with reasonable structural flow.",
+        "found_transitions": [],
+        "grade_level": "Grade 19+ (Advanced Academic)",
+        "lexical_diversity": 1.0,
+        "rating": "Good Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 70,
+        "sentence_count": 2,
+        "transition_count": 0,
+        "word_count": 36
+      },
+      "counterargument": {
+        "core_objections": [
+          "Standardized digital interventions often prioritize mechanical metrics over holistic emotional development.",
+          "Human guidance and classroom debate cultivate empathy and social skills that software cannot replicate.",
+          "Excessive screen exposure contributes to cognitive fatigue and shorter attention spans."
+        ],
+        "opposing_position": "CON",
+        "rebuttal_strategy": "To defend your PRO stance, address whether the benefits of accelerates curriculum can be achieved while mitigating these con risks.",
+        "summary": "From the CON standpoint on \"Should AI be used in education?\" (regarding accelerates curriculum, allowing struggling), challengers argue that standardized digital interventions often prioritize mechanical metrics over holistic emotional development Furthermore, human guidance and classroom debate cultivate empathy and social skills that software cannot replicate."
+      },
+      "created_at": "2026-12-04T09:49:16.636129Z",
+      "keywords": [
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "accelerates curriculum"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "allowing struggling"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "concepts peer"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "individualized explanations"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "learners master"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "master concepts"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "multiple educational"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "pacing individualized"
+        }
+      ],
+      "overall_score": 73,
+      "position": "PRO",
+      "relevance": {
+        "cosine_similarity": 0.032,
+        "explanation": "The argument directly addresses the primary core debate concepts. Key aligned terms: education, ai.",
+        "keyword_overlap_ratio": 1.0,
+        "rating": "Highly Relevant",
+        "score": 88,
+        "shared_terms": [
+          "Education",
+          "Ai"
+        ],
+        "unaddressed_topic_terms": []
+      },
+      "sentiment": {
+        "compound": -0.229,
+        "explanation": "Argument presents a critical/adversarial sentiment (polarity: -0.23). The rhetorical tone is persuasive & evidentiary, emphasizing risks or shortcomings.",
+        "label": "Moderately Negative",
+        "negative": 0.071,
+        "neutral": 0.882,
+        "polarity_percentage": 39,
+        "positive": 0.048,
+        "subjectivity": 0.18,
+        "tone": "Persuasive & Evidentiary"
+      },
+      "strengths": [
+        "Includes empirical or evidentiary framing (percent, research).",
+        "Features structured multi-sentence progression from premise to conclusion."
+      ],
+      "suggestions": [
+        "Strengthen causal mechanisms: Use connective phrasing such as 'Consequently, this results in...', 'Empirical precedent shows...', or 'Due to this asymmetry...' to explicitly trace premises to conclusions.",
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Pre-empt the CON objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Should AI be used in education?",
+      "topics": {
+        "all_detected_domains": [
+          "Education & Learning"
+        ],
+        "confidence": 69,
+        "primary_domain": "Education & Learning",
+        "secondary_domain": null,
+        "subtopics": [
+          "Accelerates Curriculum",
+          "Allowing Struggling",
+          "Concepts Peer",
+          "Individualized Explanations"
+        ]
+      },
+      "weaknesses": [
+        "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation."
+      ]
+    },
+    {
+      "_id": "c11d9500-5759-4565-a16f-21f53c21a6f2",
+      "argument": "AI tutors can provide customized pacing and individualized explanations for students, allowing struggling learners to master concepts without peer pressure. Research from multiple educational studies demonstrates that immediate diagnostic feedback accelerates curriculum mastery by over 25 percent.",
+      "argument_strength": {
+        "causal_markers": [],
+        "depth_score": 65,
+        "evidence_markers": [
+          "percent",
+          "research",
+          "studies"
+        ],
+        "evidence_score": 100,
+        "logic_score": 0,
+        "rating": "Developing Argument",
+        "score": 66,
+        "strengths": [
+          "Includes empirical or evidentiary framing (percent, research).",
+          "Features structured multi-sentence progression from premise to conclusion."
+        ],
+        "weaknesses": [
+          "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 18.0,
+        "explanation": "Clear and articulate expression. Sentences are generally coherent with reasonable structural flow.",
+        "found_transitions": [],
+        "grade_level": "Grade 19+ (Advanced Academic)",
+        "lexical_diversity": 1.0,
+        "rating": "Good Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 70,
+        "sentence_count": 2,
+        "transition_count": 0,
+        "word_count": 36
+      },
+      "counterargument": {
+        "core_objections": [
+          "Standardized digital interventions often prioritize mechanical metrics over holistic emotional development.",
+          "Human guidance and classroom debate cultivate empathy and social skills that software cannot replicate.",
+          "Excessive screen exposure contributes to cognitive fatigue and shorter attention spans."
+        ],
+        "opposing_position": "CON",
+        "rebuttal_strategy": "To defend your PRO stance, address whether the benefits of accelerates curriculum can be achieved while mitigating these con risks.",
+        "summary": "From the CON standpoint on \"Should AI be used in education?\" (regarding accelerates curriculum, allowing struggling), challengers argue that standardized digital interventions often prioritize mechanical metrics over holistic emotional development Furthermore, human guidance and classroom debate cultivate empathy and social skills that software cannot replicate."
+      },
+      "created_at": "2026-12-04T09:47:49.421846Z",
+      "keywords": [
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "accelerates curriculum"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "allowing struggling"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "concepts peer"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "individualized explanations"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "learners master"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "master concepts"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "multiple educational"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "pacing individualized"
+        }
+      ],
+      "overall_score": 73,
+      "position": "PRO",
+      "relevance": {
+        "cosine_similarity": 0.032,
+        "explanation": "The argument directly addresses the primary core debate concepts. Key aligned terms: education, ai.",
+        "keyword_overlap_ratio": 1.0,
+        "rating": "Highly Relevant",
+        "score": 88,
+        "shared_terms": [
+          "Education",
+          "Ai"
+        ],
+        "unaddressed_topic_terms": []
+      },
+      "sentiment": {
+        "compound": -0.229,
+        "explanation": "Argument presents a critical/adversarial sentiment (polarity: -0.23). The rhetorical tone is persuasive & evidentiary, emphasizing risks or shortcomings.",
+        "label": "Moderately Negative",
+        "negative": 0.071,
+        "neutral": 0.882,
+        "polarity_percentage": 39,
+        "positive": 0.048,
+        "subjectivity": 0.18,
+        "tone": "Persuasive & Evidentiary"
+      },
+      "strengths": [
+        "Includes empirical or evidentiary framing (percent, research).",
+        "Features structured multi-sentence progression from premise to conclusion."
+      ],
+      "suggestions": [
+        "Strengthen causal mechanisms: Use connective phrasing such as 'Consequently, this results in...', 'Empirical precedent shows...', or 'Due to this asymmetry...' to explicitly trace premises to conclusions.",
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Pre-empt the CON objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Should AI be used in education?",
+      "topics": {
+        "all_detected_domains": [
+          "Education & Learning"
+        ],
+        "confidence": 69,
+        "primary_domain": "Education & Learning",
+        "secondary_domain": null,
+        "subtopics": [
+          "Accelerates Curriculum",
+          "Allowing Struggling",
+          "Concepts Peer",
+          "Individualized Explanations"
+        ]
+      },
+      "weaknesses": [
+        "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation."
+      ]
+    },
+    {
+      "_id": "2db19610-35fd-4e52-a46f-d9291317b63f",
+      "argument": "AI tutors can provide customized pacing and individualized explanations for students, allowing struggling learners to master concepts without peer pressure. Research from multiple educational studies demonstrates that immediate diagnostic feedback accelerates curriculum mastery by over 25 percent.",
+      "argument_strength": {
+        "causal_markers": [],
+        "depth_score": 65,
+        "evidence_markers": [
+          "percent",
+          "research",
+          "studies"
+        ],
+        "evidence_score": 100,
+        "logic_score": 0,
+        "rating": "Developing Argument",
+        "score": 66,
+        "strengths": [
+          "Includes empirical or evidentiary framing (percent, research).",
+          "Features structured multi-sentence progression from premise to conclusion."
+        ],
+        "weaknesses": [
+          "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 18.0,
+        "explanation": "Clear and articulate expression. Sentences are generally coherent with reasonable structural flow.",
+        "found_transitions": [],
+        "grade_level": "Grade 19+ (Advanced Academic)",
+        "lexical_diversity": 1.0,
+        "rating": "Good Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 70,
+        "sentence_count": 2,
+        "transition_count": 0,
+        "word_count": 36
+      },
+      "counterargument": {
+        "core_objections": [
+          "Standardized digital interventions often prioritize mechanical metrics over holistic emotional development.",
+          "Human guidance and classroom debate cultivate empathy and social skills that software cannot replicate.",
+          "Excessive screen exposure contributes to cognitive fatigue and shorter attention spans."
+        ],
+        "opposing_position": "CON",
+        "rebuttal_strategy": "To defend your PRO stance, address whether the benefits of accelerates curriculum can be achieved while mitigating these con risks.",
+        "summary": "From the CON standpoint on \"Should AI be used in education?\" (regarding accelerates curriculum, allowing struggling), challengers argue that standardized digital interventions often prioritize mechanical metrics over holistic emotional development Furthermore, human guidance and classroom debate cultivate empathy and social skills that software cannot replicate."
+      },
+      "created_at": "2026-12-04T09:46:23.747771Z",
+      "keywords": [
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "accelerates curriculum"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "allowing struggling"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "concepts peer"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "individualized explanations"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "learners master"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "master concepts"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "multiple educational"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "pacing individualized"
+        }
+      ],
+      "overall_score": 73,
+      "position": "PRO",
+      "relevance": {
+        "cosine_similarity": 0.032,
+        "explanation": "The argument directly addresses the primary core debate concepts. Key aligned terms: education, ai.",
+        "keyword_overlap_ratio": 1.0,
+        "rating": "Highly Relevant",
+        "score": 88,
+        "shared_terms": [
+          "Education",
+          "Ai"
+        ],
+        "unaddressed_topic_terms": []
+      },
+      "sentiment": {
+        "compound": -0.229,
+        "explanation": "Argument presents a critical/adversarial sentiment (polarity: -0.23). The rhetorical tone is persuasive & evidentiary, emphasizing risks or shortcomings.",
+        "label": "Moderately Negative",
+        "negative": 0.071,
+        "neutral": 0.882,
+        "polarity_percentage": 39,
+        "positive": 0.048,
+        "subjectivity": 0.18,
+        "tone": "Persuasive & Evidentiary"
+      },
+      "strengths": [
+        "Includes empirical or evidentiary framing (percent, research).",
+        "Features structured multi-sentence progression from premise to conclusion."
+      ],
+      "suggestions": [
+        "Strengthen causal mechanisms: Use connective phrasing such as 'Consequently, this results in...', 'Empirical precedent shows...', or 'Due to this asymmetry...' to explicitly trace premises to conclusions.",
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Pre-empt the CON objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Should AI be used in education?",
+      "topics": {
+        "all_detected_domains": [
+          "Education & Learning"
+        ],
+        "confidence": 69,
+        "primary_domain": "Education & Learning",
+        "secondary_domain": null,
+        "subtopics": [
+          "Accelerates Curriculum",
+          "Allowing Struggling",
+          "Concepts Peer",
+          "Individualized Explanations"
+        ]
+      },
+      "weaknesses": [
+        "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation."
+      ]
+    },
+    {
+      "_id": "3b1604ef-441b-46aa-af56-071f361c13c9",
+      "argument": "Studies demonstrate that adaptive AI tutoring systems improve student comprehension by 30% because personalized feedback identifies conceptual gaps immediately. Furthermore, automating repetitive grading enables educators to dedicate more time to mentorship and critical discussion.",
+      "argument_strength": {
+        "causal_markers": [
+          "enables",
+          "because"
+        ],
+        "depth_score": 65,
+        "evidence_markers": [
+          "%",
+          "studies"
+        ],
+        "evidence_score": 75,
+        "logic_score": 60,
+        "rating": "Developing Argument",
+        "score": 57,
+        "strengths": [
+          "Employs causal and logical connectors (enables, because) to substantiate claims.",
+          "Includes empirical or evidentiary framing (%, studies).",
+          "Firmly reinforces the declared PRO stance with targeted evaluative vocabulary.",
+          "Features structured multi-sentence progression from premise to conclusion."
+        ],
+        "weaknesses": [
+          "Loose topical connection; drifts away from the primary debate resolution."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 16.5,
+        "explanation": "Clear and articulate expression. Sentences are generally coherent with reasonable structural flow.",
+        "found_transitions": [
+          "furthermore"
+        ],
+        "grade_level": "Grade 20+ (Advanced Academic)",
+        "lexical_diversity": 1.0,
+        "rating": "Good Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 72,
+        "sentence_count": 2,
+        "transition_count": 1,
+        "word_count": 33
+      },
+      "counterargument": {
+        "core_objections": [
+          "Over-reliance on automation risks eroding foundational critical thinking and interpersonal mentorship.",
+          "Algorithmic decision-making often inherits systemic biases and lacks transparency or ethical accountability.",
+          "Significant data privacy concerns arise when proprietary learning metrics and behavioral tracking are centralized."
+        ],
+        "opposing_position": "CON",
+        "rebuttal_strategy": "To defend your PRO stance, address whether the benefits of furthermore automating can be achieved while mitigating these con risks.",
+        "summary": "From the CON standpoint on \"Should Artificial Intelligence be integrated into higher education?\" (regarding furthermore automating, gaps immediately), challengers argue that over-reliance on automation risks eroding foundational critical thinking and interpersonal mentorship Furthermore, algorithmic decision-making often inherits systemic biases and lacks transparency or ethical accountability."
+      },
+      "created_at": "2026-12-04T09:45:57.443450Z",
+      "keywords": [
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "furthermore automating"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "gaps immediately"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "grading enables"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "identifies conceptual"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "immediately furthermore"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "improve student"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "mentorship critical"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "personalized feedback"
+        }
+      ],
+      "overall_score": 50,
+      "position": "PRO",
+      "relevance": {
+        "cosine_similarity": 0.0,
+        "explanation": "The argument does not sufficiently engage with the specified topic. Consider explicitly referencing topic concepts such as: intelligence, artificial, higher, integrated.",
+        "keyword_overlap_ratio": 0.2,
+        "rating": "Low Relevance",
+        "score": 25,
+        "shared_terms": [
+          "Education"
+        ],
+        "unaddressed_topic_terms": [
+          "Intelligence",
+          "Artificial",
+          "Higher",
+          "Integrated"
+        ]
+      },
+      "sentiment": {
+        "compound": -0.103,
+        "explanation": "Argument presents a critical/adversarial sentiment (polarity: -0.10). The rhetorical tone is analytical & objective, emphasizing risks or shortcomings.",
+        "label": "Moderately Negative",
+        "negative": 0.113,
+        "neutral": 0.812,
+        "polarity_percentage": 45,
+        "positive": 0.076,
+        "subjectivity": 0.28,
+        "tone": "Analytical & Objective"
+      },
+      "strengths": [
+        "Employs causal and logical connectors (enables, because) to substantiate claims.",
+        "Includes empirical or evidentiary framing (%, studies).",
+        "Firmly reinforces the declared PRO stance with targeted evaluative vocabulary.",
+        "Features structured multi-sentence progression from premise to conclusion."
+      ],
+      "suggestions": [
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Directly tackle core debate dimensions: Explicitly incorporate key resolution elements (Intelligence, Artificial) to tighten topical relevance.",
+        "Pre-empt the CON objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Should Artificial Intelligence be integrated into higher education?",
+      "topics": {
+        "all_detected_domains": [
+          "Technology & AI",
+          "Education & Learning"
+        ],
+        "confidence": 65,
+        "primary_domain": "Technology & AI",
+        "secondary_domain": "Education & Learning",
+        "subtopics": [
+          "Furthermore Automating",
+          "Gaps Immediately",
+          "Grading Enables",
+          "Identifies Conceptual"
+        ]
+      },
+      "weaknesses": [
+        "Loose topical connection; drifts away from the primary debate resolution."
+      ]
+    },
+    {
+      "_id": "bea42d08-a23e-44e0-8b37-5282db94aa20",
+      "argument": "AI tutors can provide customized pacing and individualized explanations for students, allowing struggling learners to master concepts without peer pressure. Research from multiple educational studies demonstrates that immediate diagnostic feedback accelerates curriculum mastery by over 25 percent.",
+      "argument_strength": {
+        "causal_markers": [],
+        "depth_score": 65,
+        "evidence_markers": [
+          "percent",
+          "research",
+          "studies"
+        ],
+        "evidence_score": 100,
+        "logic_score": 0,
+        "rating": "Developing Argument",
+        "score": 66,
+        "strengths": [
+          "Includes empirical or evidentiary framing (percent, research).",
+          "Features structured multi-sentence progression from premise to conclusion."
+        ],
+        "weaknesses": [
+          "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation."
+        ]
+      },
+      "clarity": {
+        "avg_sentence_length": 18.0,
+        "explanation": "Clear and articulate expression. Sentences are generally coherent with reasonable structural flow.",
+        "found_transitions": [],
+        "grade_level": "Grade 19+ (Advanced Academic)",
+        "lexical_diversity": 1.0,
+        "rating": "Good Clarity",
+        "reading_ease": 0.0,
+        "run_on_sentences": 0,
+        "score": 70,
+        "sentence_count": 2,
+        "transition_count": 0,
+        "word_count": 36
+      },
+      "counterargument": {
+        "core_objections": [
+          "Standardized digital interventions often prioritize mechanical metrics over holistic emotional development.",
+          "Human guidance and classroom debate cultivate empathy and social skills that software cannot replicate.",
+          "Excessive screen exposure contributes to cognitive fatigue and shorter attention spans."
+        ],
+        "opposing_position": "CON",
+        "rebuttal_strategy": "To defend your PRO stance, address whether the benefits of accelerates curriculum can be achieved while mitigating these con risks.",
+        "summary": "From the CON standpoint on \"Should AI be used in education?\" (regarding accelerates curriculum, allowing struggling), challengers argue that standardized digital interventions often prioritize mechanical metrics over holistic emotional development Furthermore, human guidance and classroom debate cultivate empathy and social skills that software cannot replicate."
+      },
+      "created_at": "2026-12-04T09:21:07.212494Z",
+      "keywords": [
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "accelerates curriculum"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "allowing struggling"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "concepts peer"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "individualized explanations"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "learners master"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "master concepts"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "multiple educational"
+        },
+        {
+          "category": "Key Phrase",
+          "is_bigram": true,
+          "score": 40,
+          "word": "pacing individualized"
+        }
+      ],
+      "overall_score": 73,
+      "position": "PRO",
+      "relevance": {
+        "cosine_similarity": 0.032,
+        "explanation": "The argument directly addresses the primary core debate concepts. Key aligned terms: education, ai.",
+        "keyword_overlap_ratio": 1.0,
+        "rating": "Highly Relevant",
+        "score": 88,
+        "shared_terms": [
+          "Education",
+          "Ai"
+        ],
+        "unaddressed_topic_terms": []
+      },
+      "sentiment": {
+        "compound": -0.229,
+        "explanation": "Argument presents a critical/adversarial sentiment (polarity: -0.23). The rhetorical tone is persuasive & evidentiary, emphasizing risks or shortcomings.",
+        "label": "Moderately Negative",
+        "negative": 0.071,
+        "neutral": 0.882,
+        "polarity_percentage": 39,
+        "positive": 0.048,
+        "subjectivity": 0.18,
+        "tone": "Persuasive & Evidentiary"
+      },
+      "strengths": [
+        "Includes empirical or evidentiary framing (percent, research).",
+        "Features structured multi-sentence progression from premise to conclusion."
+      ],
+      "suggestions": [
+        "Strengthen causal mechanisms: Use connective phrasing such as 'Consequently, this results in...', 'Empirical precedent shows...', or 'Due to this asymmetry...' to explicitly trace premises to conclusions.",
+        "De-densify complex sentences: Break longer sentences into crisp declarative propositions to elevate readability and retention.",
+        "Pre-empt the CON objection: Acknowledge the opposing concern upfront and demonstrate why your position remains superior."
+      ],
+      "topic": "Should AI be used in education?",
+      "topics": {
+        "all_detected_domains": [
+          "Education & Learning"
+        ],
+        "confidence": 69,
+        "primary_domain": "Education & Learning",
+        "secondary_domain": null,
+        "subtopics": [
+          "Accelerates Curriculum",
+          "Allowing Struggling",
+          "Concepts Peer",
+          "Individualized Explanations"
+        ]
+      },
+      "weaknesses": [
+        "Few explicit causal connectors; relies on juxtaposed statements rather than structured logical derivation."
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "_id": "0d700124-28ad-476a-9b91-4e8767e92c8c",
+      "comparison": {
+        "con_unique_keywords": [
+          "Mentorship Exposing",
+          "Data Private",
+          "Pedagogic Benefits",
+          "Behavioral Data",
+          "Diminishing Genuine"
+        ],
+        "metrics_comparison": {
+          "argument_strength": {
+            "con": 58,
+            "pro": 66
+          },
+          "clarity": {
+            "con": 70,
+            "pro": 70
+          },
+          "overall_score": {
+            "con": 66,
+            "pro": 73
+          },
+          "relevance": {
+            "con": 88,
+            "pro": 88
+          },
+          "sentiment_polarity": {
+            "con": -0.658,
+            "pro": -0.229
+          },
+          "word_count": {
+            "con": 25,
+            "pro": 36
+          }
+        },
+        "objective_synthesis": [
+          "Both arguments demonstrate comparable levels of syntactic clarity and accessibility.",
+          "The PRO argument incorporates more explicit empirical markers and evidentiary references.",
+          "The PRO argument adopts a moderately negative stance (Persuasive & Evidentiary), whereas the CON argument adopts a strongly negative stance (Impassioned)."
+        ],
+        "pro_unique_keywords": [
+          "Individualized Explanations",
+          "Concepts Peer",
+          "Learners Master",
+          "Multiple Educational",
+          "Master Concepts"
+        ],
+        "shared_keywords": [],
+        "similarity_description": "Distinct focal points; arguments approach the topic through fundamentally divergent premises.",
+        "similarity_score": 2
+      },
+      "con_argument": "Implementing AI in schools risks commodifying education, diminishing genuine teacher-student mentorship, and exposing sensitive pupil behavioral data to private tech conglomerates without verified pedagogic benefits.",
+      "created_at": "2026-12-04T09:49:53.202076Z",
+      "pro_argument": "AI tutors can provide customized pacing and individualized explanations for students, allowing struggling learners to master concepts without peer pressure. Research from multiple educational studies demonstrates that immediate diagnostic feedback accelerates curriculum mastery by over 25 percent.",
+      "topic": "Should AI be used in education?"
+    },
+    {
+      "_id": "be6cdb26-24ec-4570-b0ca-ab2769d1f61d",
+      "comparison": {
+        "con_unique_keywords": [
+          "Content Safety",
+          "Legitimate Political",
+          "Chills Legitimate",
+          "Algorithms Creates",
+          "Discourse Penalizes"
+        ],
+        "metrics_comparison": {
+          "argument_strength": {
+            "con": 52,
+            "pro": 47
+          },
+          "clarity": {
+            "con": 66,
+            "pro": 72
+          },
+          "overall_score": {
+            "con": 55,
+            "pro": 44
+          },
+          "relevance": {
+            "con": 62,
+            "pro": 25
+          },
+          "sentiment_polarity": {
+            "con": 0.527,
+            "pro": -0.178
+          },
+          "word_count": {
+            "con": 27,
+            "pro": 34
+          }
+        },
+        "objective_synthesis": [
+          "Both arguments demonstrate comparable levels of syntactic clarity and accessibility.",
+          "The PRO argument incorporates more explicit empirical markers and evidentiary references.",
+          "The PRO argument adopts a moderately negative stance (Assertive & Direct), whereas the CON argument adopts a strongly positive stance (Impassioned)."
+        ],
+        "pro_unique_keywords": [
+          "Amplifying Sensationalism",
+          "Mental Health",
+          "Algorithmic Feeds",
+          "Adolescent Depression",
+          "Clinical Psychological"
+        ],
+        "shared_keywords": [],
+        "similarity_description": "Distinct focal points; arguments approach the topic through fundamentally divergent premises.",
+        "similarity_score": 2
+      },
+      "con_argument": "Mandating government regulation over recommendation algorithms creates dangerous precedents for state censorship, chills legitimate political discourse, and penalizes platform innovation under the subjective pretext of content safety.",
+      "created_at": "2026-12-04T09:49:16.893471Z",
+      "pro_argument": "Unregulated algorithmic feeds maximize engagement by systematically amplifying sensationalism and extreme content, which documented clinical psychological studies link to adolescent depression and mental health decline. Therefore, independent regulatory oversight is essential for public welfare.",
+      "topic": "Should social media algorithms be legally regulated?"
+    },
+    {
+      "_id": "71c9b197-a052-402f-bf15-460008c23fff",
+      "comparison": {
+        "con_unique_keywords": [
+          "Mentorship Exposing",
+          "Data Private",
+          "Pedagogic Benefits",
+          "Behavioral Data",
+          "Diminishing Genuine"
+        ],
+        "metrics_comparison": {
+          "argument_strength": {
+            "con": 58,
+            "pro": 66
+          },
+          "clarity": {
+            "con": 70,
+            "pro": 70
+          },
+          "overall_score": {
+            "con": 66,
+            "pro": 73
+          },
+          "relevance": {
+            "con": 88,
+            "pro": 88
+          },
+          "sentiment_polarity": {
+            "con": -0.658,
+            "pro": -0.229
+          },
+          "word_count": {
+            "con": 25,
+            "pro": 36
+          }
+        },
+        "objective_synthesis": [
+          "Both arguments demonstrate comparable levels of syntactic clarity and accessibility.",
+          "The PRO argument incorporates more explicit empirical markers and evidentiary references.",
+          "The PRO argument adopts a moderately negative stance (Persuasive & Evidentiary), whereas the CON argument adopts a strongly negative stance (Impassioned)."
+        ],
+        "pro_unique_keywords": [
+          "Individualized Explanations",
+          "Concepts Peer",
+          "Learners Master",
+          "Multiple Educational",
+          "Master Concepts"
+        ],
+        "shared_keywords": [],
+        "similarity_description": "Distinct focal points; arguments approach the topic through fundamentally divergent premises.",
+        "similarity_score": 2
+      },
+      "con_argument": "Implementing AI in schools risks commodifying education, diminishing genuine teacher-student mentorship, and exposing sensitive pupil behavioral data to private tech conglomerates without verified pedagogic benefits.",
+      "created_at": "2026-12-04T09:46:23.789417Z",
+      "pro_argument": "AI tutors can provide customized pacing and individualized explanations for students, allowing struggling learners to master concepts without peer pressure. Research from multiple educational studies demonstrates that immediate diagnostic feedback accelerates curriculum mastery by over 25 percent.",
+      "topic": "Should AI be used in education?"
+    }
+  ],
+  "success": true,
+  "total_analyses": 10,
+  "total_comparisons": 3
+}
